@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Proyecto de Graduación — Mi Experiencia</title>
+
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+  <link rel="stylesheet" href="proyecto de graducion.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header id="header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="logo">Mi Proyecto</div>
+        <div class="tagline">Koodland · Proyectos · Canal · Contacto</div>
+      </div>
+
+      <div class="menu-hamburguesa">
+        <button class="hamb-icon" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        <nav class="menu" id="mainNav" aria-label="Menú principal">
+          <a href="#inicio">Inicio</a>
+          <a href="#carrusel">Carrusel</a>
+          <a href="#experiencia">Experiencia</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#youtube">YouTube</a>
+          <a href="#comentarios">Comentarios</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="inicio" class="panel hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <h1>Mi experiencia en Koodland y proyectos</h1>
+          <p class="lead">En este sitio comparto mi recorrido, proyectos destacados, videos y la forma de contactarme. Todo preparado para mi presentación de graduación.</p>
+          <div class="hero-actions">
+            <a class="cta" href="#proyectos">Ver Proyectos</a>
+            <a class="ghost" href="#youtube">Ver Videos</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="logo.png" alt="Captura proyecto / portada" id="heroImg">
+        </div>
+      </div>
+    </section>
+
+    <section id="carrusel" class="panel">
+      <h2>Proyectos Destacados (Carrusel)</h2>
+      <div class="mi-carrusel">
+        <div><img src="1.png" alt="Proyecto 1"></div>
+        <div><img src="2.png" alt="Proyecto 2"></div>
+        <div><img src="3.png" alt="Proyecto 3"></div>
+        <div><img src="4.png" alt="Proyecto 4"></div>
+        <div><img src="5.png" alt="Proyecto 5"></div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="panel">
+      <h2>Mi Experiencia Personal</h2>
+      <ul class="timeline">
+        <li><strong>2024:</strong> Empecé en Koodland — fundamentos de Web y Python.</li>
+        <li><strong>2024:</strong> Primeros proyectos: páginas y mini-juegos en Roblox.</li>
+        <li><strong>2025:</strong> Colaboraciones, mejoras y uso de IA para prototipos.</li>
+        <li><strong>2025:</strong> Proyectos de graduación: este sitio (presentación + portfolio).</li>
+      </ul>
+    </section>
+
+    <section id="proyectos" class="panel">
+      <h2>Proyectos</h2>
+      <div class="proyectos-grid">
+        <article class="card">
+          <img src="proyecto1.png" alt="Proywecto 1">
+          <h3>Proyecto 1 — scratch</h3>
+          <p>Descripción breve del proyecto 1 — juego de age of empire</p>
+          <p class="meta">Tecnologías: scratch</p>
+        </article>
+
+        <article class="card">
+          <img src="proyecto2.png" alt="Proyecto 2">
+          <h3>Proyecto 2 — Mini Juego</h3>
+          <p>Descripción breve del proyecto 2 —juego de RIVALS roblox 2d en pgzero.</p>
+          <p class="meta">Tecnologías: pygame + python</p>
+        </article>
+
+        <article class="card">
+          <img src="proyecto3.webp" alt="Proyecto 3">
+          <h3>Proyecto 3 — pagina RIVALS</h3>
+          <p>Descripción breve del proyecto 3 — wikipedia de RIVALS.</p>
+          <p class="meta">Tecnologías: html + css</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="youtube" class="panel">
+      <h2>Mi Canal de YouTube</h2>
+      <p class="lead">Videos propios sobre Pet Sim 99, Muscle Legends, RIVALS y Minecraft.</p>
+      <div class="videos-grid">
+        <div class="video-card">
+          <iframe loading="lazy" width="560" height="315"
+            src="https://www.youtube.com/watch?v=fGSlOx8gork"
+            title="Video 1" frameborder="0" allowfullscreen></iframe>
+        </div>
+        <div class="video-card">
+          <iframe loading="lazy" width="560" height="315"
+            src="https://www.youtube.com/watch?v=_RA8BWry3SY"
+            title="Video 2" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="youtube-cta">
+        <a class="cta ghost" href="https://www.youtube.com/@gabo_tiqnia" target="_blank" rel="noopener">Ir a mi canal — Suscríbete</a>
+      </div>
+    </section>
+
+    <section id="comentarios" class="panel">
+      <h2>Comentarios</h2>
+      <form id="form-comentarios" class="card form-compact">
+        <input type="text" id="nombre-com" placeholder="Tu nombre" required>
+        <textarea id="mensaje-com" placeholder="Comentario" required></textarea>
+        <div class="form-row">
+          <button type="submit" class="btn primary">Agregar Comentario</button>
+        </div>
+      </form>
+
+      <div id="comentarios-lista" class="comments-list"></div>
+    </section>
+
+    <section id="contacto" class="panel">
+      <h2>Contáctame</h2>
+
+      <form id="form-contacto" class="card form-compact">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="email" id="email" placeholder="Correo electrónico" required>
+        <textarea id="mensaje" placeholder="Mensaje" required></textarea>
+        <div class="form-row">
+          <button type="submit" class="btn primary">Enviar</button>
+        </div>
+      </form>
+
+      <p id="mensaje-exito" class="mensaje-exito" aria-live="polite"></p>
+
+      <div id="contactos-guardados" class="card contacts-list" aria-live="polite"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; 2025 Mi Proyecto de Graduación — Hecho por mí</p>
+      <p class="small">Contacto: <a href="mailto:ge.acostao@gmail.com">ge.acostao@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  <script src="proyecto de graduacion.js"></script>
+</body>
+</html>
